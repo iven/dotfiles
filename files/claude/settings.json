@@ -1,5 +1,6 @@
 {
   "env": {
+    "CLAUDE_CODE_AUTO_MODE_SERVER": "0",
     "ENABLE_TOOL_SEARCH": "true",
     "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "272000",
     "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "384000",
@@ -40,7 +41,7 @@
       "Read(./**/.env.*)"
     ]
   },
-  "model": "auto/deepseek-v4.1-flash[1m]",
+  "model": "sonnet[1m]",
   "modelPicker": {
     "options": [
       {
@@ -71,7 +72,7 @@
       {
         "description": "via magpie",
         "label": "Hy4 preview · routing group",
-        "model": "auto/hy4-preview[1m]"
+        "model": "auto/hy4-preview"
       },
       {
         "description": "via magpie",
@@ -85,53 +86,13 @@
       },
       {
         "description": "via magpie",
+        "label": "MiniMax M3.1 Flash · OpenCode Go",
+        "model": "opencode-go/minimax-m3.1-flash[1m]"
+      },
+      {
+        "description": "via magpie",
         "label": "DeepSeek V4.1 Flash · OpenCode Go",
         "model": "opencode-go/deepseek-v4.1-flash[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "DeepSeek V4 Pro · OpenCode Go",
-        "model": "opencode-go/deepseek-v4-pro[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "GLM-5.2 · OpenCode Go",
-        "model": "opencode-go/glm-5.2[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "GLM-5.3 · OpenCode Go",
-        "model": "opencode-go/glm-5.3[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "Grok 4.7 · OpenCode Go",
-        "model": "opencode-go/grok-4.7"
-      },
-      {
-        "description": "via magpie",
-        "label": "Muse Spark 1.2 Contributor · OpenCode Go",
-        "model": "opencode-go/muse-spark-1.2-contributor[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "Muse Spark 1.3 Contributor · OpenCode Go",
-        "model": "opencode-go/muse-spark-1.3-contributor[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "GLM-5.3-Flash · OpenCode Go",
-        "model": "opencode-go/glm-5.3-flash[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "GPT-5.6 Luna · OpenCode Go",
-        "model": "opencode-go/gpt-5.6-luna"
-      },
-      {
-        "description": "via magpie",
-        "label": "GPT-6 Luna · OpenCode Go",
-        "model": "opencode-go/gpt-6-luna"
       },
       {
         "description": "via magpie",
@@ -140,23 +101,13 @@
       },
       {
         "description": "via magpie",
-        "label": "Hy3 · OpenCode Go",
-        "model": "opencode-go/hy3"
+        "label": "Beam Free · OpenCode Go",
+        "model": "opencode-go/beam-free[1m]"
       },
       {
         "description": "via magpie",
-        "label": "Hy4 preview · OpenCode Go",
-        "model": "opencode-go/hy4-preview[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "Kimi K2.7 Code · OpenCode Go",
-        "model": "opencode-go/kimi-k2.7-code"
-      },
-      {
-        "description": "via magpie",
-        "label": "Kimi K3 · OpenCode Go",
-        "model": "opencode-go/kimi-k3[1m]"
+        "label": "GPT-6 Luna · OpenCode Go",
+        "model": "opencode-go/gpt-6-luna"
       },
       {
         "description": "via magpie",
@@ -170,18 +121,8 @@
       },
       {
         "description": "via magpie",
-        "label": "MiniMax-M3 · OpenCode Go",
-        "model": "opencode-go/minimax-m3[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "MiniMax M3.1 Flash · OpenCode Go",
-        "model": "opencode-go/minimax-m3.1-flash[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "LongCat-2.0 · OpenCode Go",
-        "model": "opencode-go/longcat-2.0[1m]"
+        "label": "Grok 4.7 · OpenCode Go",
+        "model": "opencode-go/grok-4.7"
       },
       {
         "description": "via magpie",
@@ -190,8 +131,33 @@
       },
       {
         "description": "via magpie",
-        "label": "Beam Free · OpenCode Go",
-        "model": "opencode-go/beam-free[1m]"
+        "label": "Muse Spark 1.3 Contributor · OpenCode Go",
+        "model": "opencode-go/muse-spark-1.3-contributor[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "Hy4 preview · OpenCode Go",
+        "model": "opencode-go/hy4-preview"
+      },
+      {
+        "description": "via magpie",
+        "label": "GLM-5.3-Flash · OpenCode Go",
+        "model": "opencode-go/glm-5.3-flash[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "Qwen3.8 Flash · OpenCode Go",
+        "model": "opencode-go/qwen3.8-flash[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "GLM-5.3 · OpenCode Go",
+        "model": "opencode-go/glm-5.3[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "Muse Spark 1.2 Contributor · OpenCode Go",
+        "model": "opencode-go/muse-spark-1.2-contributor[1m]"
       },
       {
         "description": "via magpie",
@@ -200,8 +166,43 @@
       },
       {
         "description": "via magpie",
-        "label": "Qwen3.8 Flash · OpenCode Go",
-        "model": "opencode-go/qwen3.8-flash[1m]"
+        "label": "Kimi K3 · OpenCode Go",
+        "model": "opencode-go/kimi-k3[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "GPT-5.6 Luna · OpenCode Go",
+        "model": "opencode-go/gpt-5.6-luna"
+      },
+      {
+        "description": "via magpie",
+        "label": "Hy3 · OpenCode Go",
+        "model": "opencode-go/hy3"
+      },
+      {
+        "description": "via magpie",
+        "label": "LongCat-2.0 · OpenCode Go",
+        "model": "opencode-go/longcat-2.0[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "GLM-5.2 · OpenCode Go",
+        "model": "opencode-go/glm-5.2[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "Kimi K2.7 Code · OpenCode Go",
+        "model": "opencode-go/kimi-k2.7-code"
+      },
+      {
+        "description": "via magpie",
+        "label": "MiniMax-M3 · OpenCode Go",
+        "model": "opencode-go/minimax-m3[1m]"
+      },
+      {
+        "description": "via magpie",
+        "label": "DeepSeek V4 Pro · OpenCode Go",
+        "model": "opencode-go/deepseek-v4-pro[1m]"
       },
       {
         "description": "via magpie",
@@ -220,13 +221,13 @@
       },
       {
         "description": "via magpie",
-        "label": "GLM-5.3-Flash · SiliconFlow",
-        "model": "siliconflow/zai-org/GLM-5.3-Flash[1m]"
+        "label": "Hy4 preview · SiliconFlow",
+        "model": "siliconflow/tencent/Hy4-preview"
       },
       {
         "description": "via magpie",
-        "label": "Hy4 preview · SiliconFlow",
-        "model": "siliconflow/tencent/Hy4-preview[1m]"
+        "label": "GLM-5.3-Flash · SiliconFlow",
+        "model": "siliconflow/zai-org/GLM-5.3-Flash[1m]"
       },
       {
         "description": "via magpie",
@@ -235,8 +236,8 @@
       },
       {
         "description": "via magpie",
-        "label": "DeepSeek V4 Flash · SiliconFlow",
-        "model": "siliconflow/deepseek-ai/DeepSeek-V4-Flash[1m]"
+        "label": "Qwen3.8 27B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.8-27B"
       },
       {
         "description": "via magpie",
@@ -255,13 +256,18 @@
       },
       {
         "description": "via magpie",
+        "label": "DeepSeek V4 Flash · SiliconFlow",
+        "model": "siliconflow/deepseek-ai/DeepSeek-V4-Flash[1m]"
+      },
+      {
+        "description": "via magpie",
         "label": "DeepSeek V4 Pro · SiliconFlow",
         "model": "siliconflow/deepseek-ai/DeepSeek-V4-Pro[1m]"
       },
       {
         "description": "via magpie",
-        "label": "Qwen3.8 27B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.8-27B"
+        "label": "Qwen3.6 27B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.6-27B"
       },
       {
         "description": "via magpie",
@@ -270,13 +276,38 @@
       },
       {
         "description": "via magpie",
+        "label": "Qwen3.6 35B-A3B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.6-35B-A3B"
+      },
+      {
+        "description": "via magpie",
         "label": "zai-org/GLM-5.1 · SiliconFlow",
         "model": "siliconflow/Pro/zai-org/GLM-5.1"
       },
       {
         "description": "via magpie",
-        "label": "XingChenAGI/Xing4.0-29B · SiliconFlow",
-        "model": "siliconflow/XingChenAGI/Xing4.0-29B"
+        "label": "Qwen3.5 4B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.5-4B"
+      },
+      {
+        "description": "via magpie",
+        "label": "Qwen3.5 122B-A10B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.5-122B-A10B"
+      },
+      {
+        "description": "via magpie",
+        "label": "Qwen3.5 27B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.5-27B"
+      },
+      {
+        "description": "via magpie",
+        "label": "Qwen3.5 35B-A3B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.5-35B-A3B"
+      },
+      {
+        "description": "via magpie",
+        "label": "Qwen3.5 9B · SiliconFlow",
+        "model": "siliconflow/Qwen/Qwen3.5-9B"
       },
       {
         "description": "via magpie",
@@ -300,38 +331,8 @@
       },
       {
         "description": "via magpie",
-        "label": "Qwen3.6 35B-A3B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.6-35B-A3B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.6 27B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.6-27B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.5 122B-A10B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.5-122B-A10B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.5 35B-A3B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.5-35B-A3B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.5 27B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.5-27B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.5 9B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.5-9B"
-      },
-      {
-        "description": "via magpie",
-        "label": "Qwen3.5 4B · SiliconFlow",
-        "model": "siliconflow/Qwen/Qwen3.5-4B"
+        "label": "XingChenAGI/Xing4.0-29B · SiliconFlow",
+        "model": "siliconflow/XingChenAGI/Xing4.0-29B"
       }
     ]
   },
@@ -367,7 +368,6 @@
     "claude-md-management@claude-plugins-official": true,
     "context-mode@context-mode": true,
     "context7@claude-plugins-official": true,
-    "mem0@mem0-plugins": true,
     "skill-creator@claude-plugins-official": true,
     "workmux-status@workmux": true
   },
@@ -376,12 +376,6 @@
       "source": {
         "source": "github",
         "repo": "mksglu/context-mode"
-      }
-    },
-    "mem0-plugins": {
-      "source": {
-        "source": "github",
-        "repo": "mem0ai/mem0"
       }
     },
     "workmux": {
