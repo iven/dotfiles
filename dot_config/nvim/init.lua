@@ -396,6 +396,35 @@ require("lazy").setup({
     opts_extend = { "sources.default" }
   },
   {
+    'milanglacier/minuet-ai.nvim',
+    lazy = false,
+    config = function()
+      require('minuet').setup {
+        provider = 'openai_compatible',
+        provider_options = {
+          openai_compatible = {
+            end_point = 'http://127.0.0.1:3425/v1/chat/completions',
+            api_key = function() return 'magpie' end,
+            name = 'Magpie',
+            -- 需使用非推理模型，推理模型会返回推理过程
+            model = 'opencode-go/minimax-m3',
+          },
+        },
+        virtualtext = {
+          show_on_completion_menu = true,
+          auto_trigger_ft = { '*' },
+          auto_trigger_ignore_ft = { 'text', 'markdown' },
+          keymap = {
+            accept = '<M-a>',
+            accept_line = '<C-f>',
+            prev = '<M-[>',
+            next = '<M-]>',
+          },
+        },
+      }
+    end,
+  },
+  {
     "yetone/avante.nvim",
     cond = vim.fn.has('nvim-0.10.0') == 1,
     event = "VeryLazy",
