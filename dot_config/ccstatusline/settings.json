@@ -18,31 +18,6 @@
         "type": "context-percentage",
         "color": "cyan",
         "rawValue": true
-      },
-      {
-        "id": "flex-sep-1",
-        "type": "flex-separator"
-      },
-      {
-        "id": "cc-quota-status",
-        "type": "custom-command",
-        "commandPath": "/Users/iven/.local/bin/cc-quota status",
-        "timeout": 1500,
-        "color": "hex:6e6a86"
-      },
-      {
-        "id": "cc-quota-quota",
-        "type": "custom-command",
-        "commandPath": "/Users/iven/.local/bin/cc-quota quota",
-        "timeout": 1500,
-        "color": "hex:c4a7e7"
-      },
-      {
-        "id": "cc-quota-days",
-        "type": "custom-command",
-        "commandPath": "/Users/iven/.local/bin/cc-quota days",
-        "timeout": 1500,
-        "color": "hex:3e8fb0"
       }
     ],
     [],

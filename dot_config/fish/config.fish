@@ -67,7 +67,7 @@ if status is-interactive
     end
 
     if command -sq eza
-        alias ls "eza --icons"
+        alias ls "eza --icons=auto"
         abbr -a tree ls --tree
         abbr -a la ls -lahmubg --time-style long-iso --git
     end
