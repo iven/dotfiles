@@ -1,0 +1,19 @@
+# Hindsight 本地 MCP 服务（chezmoi 管理：dot_config/hindsight/env）
+
+# 只监听本机。上游默认 0.0.0.0，会把服务暴露到局域网。
+HINDSIGHT_API_HOST=127.0.0.1
+HINDSIGHT_API_PORT=8888
+
+# 上游默认 local（sentence-transformers，依赖 torch）；这里只装了 onnx 运行时。
+# ONNX 默认模型分别为 intfloat/multilingual-e5-small 与 hindsight-ai/hs-rerank-1，均支持中文。
+HINDSIGHT_API_EMBEDDINGS_PROVIDER=onnx
+HINDSIGHT_API_RERANKER_PROVIDER=onnx
+
+# LLM 统一走本机 magpie 网关；网关只监听 127.0.0.1 且不校验密钥。
+HINDSIGHT_API_LLM_PROVIDER=openai
+HINDSIGHT_API_LLM_BASE_URL=http://127.0.0.1:3425/v1
+HINDSIGHT_API_LLM_API_KEY=magpie
+HINDSIGHT_API_LLM_MODEL=opencode-go/glm-5.3-flash
+
+# retain（事实抽取）单独用 DeepSeek Flash，其余操作继承上面的全局配置。
+HINDSIGHT_API_RETAIN_LLM_MODEL=opencode-go/deepseek-v4.1-flash

@@ -1,0 +1,13 @@
+[Unit]
+Description=Hindsight local MCP server
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/hindsight/env
+ExecStart=%h/.local/bin/hindsight-local-mcp
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=0
+
+[Install]
+WantedBy=default.target
