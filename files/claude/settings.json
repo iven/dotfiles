@@ -55,6 +55,11 @@
     "options": [
       {
         "description": "via magpie",
+        "label": "DeepSeek V4.1 Flash 1214 · OpenCode Go",
+        "model": "opencode-go/deepseek-v4.1-flash[1m]"
+      },
+      {
+        "description": "via magpie",
         "label": "Qwen4 Max · OpenCode Go",
         "model": "opencode-go/qwen4-max[1m]"
       },
@@ -82,11 +87,6 @@
         "description": "via magpie",
         "label": "MiniMax-M3.1-Flash · OpenCode Go",
         "model": "opencode-go/minimax-m3.1-flash[1m]"
-      },
-      {
-        "description": "via magpie",
-        "label": "DeepSeek V4.1 Flash 1017 · OpenCode Go",
-        "model": "opencode-go/deepseek-v4.1-flash[1m]"
       },
       {
         "description": "via magpie",
